@@ -1,0 +1,73 @@
+[build]
+  publish = "."
+
+# HTML - no cache, always fresh
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Images - cache aggressively (1 year)
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Static files - cache aggressively
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# SEO/crawler files - moderate cache
+[[headers]]
+  for = "/robots.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+    Content-Type = "application/xml"
+
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+    Content-Type = "text/plain"
+
+# Redirect www to non-www
+[[redirects]]
+  from = "https://www.nootrias.com/*"
+  to = "https://nootrias.com/:splat"
+  status = 301
+  force = true
+
+# Redirect http to https (Netlify handles this by default, but explicit is better)
+[[redirects]]
+  from = "http://nootrias.com/*"
+  to = "https://nootrias.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.nootrias.com/*"
+  to = "https://nootrias.com/:splat"
+  status = 301
+  force = true

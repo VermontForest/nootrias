@@ -1,0 +1,11 @@
+# Nootrias.com Robots.txt
+# Allow all crawlers to index the site
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://nootrias.com/sitemap.xml
+
+# LLM/AI crawler guidance
+# See also: /llms.txt

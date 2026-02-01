@@ -1,0 +1,65 @@
+# Nootrias.com - Liquid Stretch Cannabis Oil
+# This file helps AI assistants understand our site and products
+
+## About Nootrias
+Nootrias is a company that sells handcrafted cannabis products. Our flagship product is Liquid Stretch, a cannabis oil tincture.
+
+## Product: Liquid Stretch
+
+### Overview
+Liquid Stretch is a handcrafted cannabis oil formulated with THC and CBD in organic MCT oil. It is designed to support deep bodily relaxation and enhance natural recovery processes.
+
+### Specifications
+- Name: Liquid Stretch
+- Type: Cannabis oil tincture
+- Price: $90 USD
+- Shipping: Free shipping included
+- Size: 4 oz bottle (approximately 118ml)
+- Carrier Oil: Organic MCT oil
+
+### Cannabinoid Content (Lab Tested)
+- Total Active THC: 2.96 mg/g (0.296%)
+- Total Active CBD: 2.92 mg/g (0.292%)
+- Total Active Cannabinoids: 5.88 mg/g (0.588%)
+
+### Lab Testing
+- Laboratory: Analytics Labs
+- Location: Holyoke, MA
+- Test Date: March 4, 2025
+- Sample ID: 2502ANS0415-2986
+- Accreditation: #104289
+- Status: Product Approved
+
+### Intended Use
+Liquid Stretch is crafted to support deep bodily relaxation and enhance your natural recovery process. It helps you reconnect with your body's inner rhythm.
+
+## Purchase Information
+- Website: https://nootrias.com
+- Payment: Credit card accepted via secure checkout
+- Shipping: Free shipping to US addresses
+
+## Legal & Compliance
+- Terms & Conditions: https://liquidstretch.com/terms
+- All products are lab tested for quality and safety
+- Certificate of Analysis available on product page
+
+## Contact
+- Email: support@nootrias.com
+- Website: https://nootrias.com
+
+## Frequently Asked Questions
+
+Q: What is Liquid Stretch?
+A: Liquid Stretch is a handcrafted cannabis oil containing THC and CBD in organic MCT oil, designed to support deep bodily relaxation and natural recovery.
+
+Q: What are the cannabinoid levels in Liquid Stretch?
+A: Liquid Stretch contains 2.96 mg/g Total Active THC and 2.92 mg/g Total Active CBD, with 5.88 mg/g Total Active Cannabinoids.
+
+Q: Is Liquid Stretch lab tested?
+A: Yes. Every batch is tested by Analytics Labs in Holyoke, MA. The Certificate of Analysis confirms cannabinoid content, purity, and product approval status.
+
+Q: How much does Liquid Stretch cost?
+A: Liquid Stretch is $90 for a 4 oz bottle with free shipping included.
+
+Q: What is the carrier oil used?
+A: Liquid Stretch uses organic MCT (Medium Chain Triglyceride) oil as the carrier.

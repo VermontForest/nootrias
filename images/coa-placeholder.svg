@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1035" viewBox="0 0 800 1035">
+  <defs>
+    <linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#f5f5f5"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Paper background -->
+  <rect width="800" height="1035" fill="url(#paper)"/>
+  <rect x="10" y="10" width="780" height="1015" fill="none" stroke="#e0e0e0" stroke-width="2"/>
+  
+  <!-- Header area -->
+  <rect x="30" y="30" width="200" height="60" rx="5" fill="#f0f0f0"/>
+  <text x="130" y="68" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#666">Analytics Labs</text>
+  
+  <text x="600" y="50" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#2d5a3d">Certificate of Analysis</text>
+  
+  <!-- Placeholder content -->
+  <g transform="translate(50, 150)">
+    <rect width="700" height="30" rx="3" fill="#f5f5f5"/>
+    <rect y="50" width="500" height="20" rx="3" fill="#f5f5f5"/>
+    <rect y="80" width="600" height="20" rx="3" fill="#f5f5f5"/>
+    <rect y="110" width="450" height="20" rx="3" fill="#f5f5f5"/>
+  </g>
+  
+  <!-- Sample info box -->
+  <rect x="50" y="300" width="700" height="150" rx="5" fill="#fafafa" stroke="#e0e0e0"/>
+  <text x="400" y="340" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#2d5a3d">Sample Information</text>
+  <text x="100" y="380" font-family="system-ui, sans-serif" font-size="12" fill="#666">Sample ID: 2502ANS0415-2986</text>
+  <text x="100" y="410" font-family="system-ui, sans-serif" font-size="12" fill="#666">Date Tested: 03/04/2025</text>
+  <text x="100" y="440" font-family="system-ui, sans-serif" font-size="12" fill="#666">Status: Product Approved</text>
+  
+  <!-- Results grid -->
+  <g transform="translate(50, 500)">
+    <text x="0" y="0" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#2d5a3d">Cannabinoid Results</text>
+    
+    <rect y="20" width="220" height="80" rx="5" fill="#2d5a3d" opacity="0.1"/>
+    <text x="110" y="55" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="bold" fill="#2d5a3d">2.96 mg/g</text>
+    <text x="110" y="80" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#666">Total Active THC</text>
+    
+    <rect x="240" y="20" width="220" height="80" rx="5" fill="#2d5a3d" opacity="0.1"/>
+    <text x="350" y="55" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="bold" fill="#2d5a3d">2.92 mg/g</text>
+    <text x="350" y="80" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#666">Total Active CBD</text>
+    
+    <rect x="480" y="20" width="220" height="80" rx="5" fill="#2d5a3d" opacity="0.1"/>
+    <text x="590" y="55" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="bold" fill="#2d5a3d">5.88 mg/g</text>
+    <text x="590" y="80" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#666">Total Cannabinoids</text>
+  </g>
+  
+  <!-- Placeholder notice -->
+  <rect x="150" y="750" width="500" height="100" rx="10" fill="#fff3cd" stroke="#ffc107"/>
+  <text x="400" y="790" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#856404">PLACEHOLDER IMAGE</text>
+  <text x="400" y="815" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#856404">Replace with actual COA image:</text>
+  <text x="400" y="835" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#856404">images/coa.png or images/coa.webp</text>
+  
+  <!-- Footer -->
+  <text x="400" y="980" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#999">Accreditation #104289 | Analytics Labs, Holyoke, MA</text>
+</svg>
